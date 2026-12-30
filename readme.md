@@ -6,7 +6,7 @@ A warm, gradient-anchored design language for **JuicySuite** — a card-centric 
 Built from the uploaded zip **"JuicySuite Design System v2.0 – 26May2026"** (`uploads/JuicySuite Design System v2.0 - 26May2026/`), which itself was distilled from `juicysuite-design-md/design.md` and `design-system.html` (not included). Used from it: `colors_and_type.css`, `GRADIENT_GUIDELINES.md` (latest gradient rules — take precedence), `README.md`, `ui_kits/saas-app/*.jsx`, `ui_kits/marketing/*.jsx`, `preview/*.html`, the three wordmark SVGs, Montserrat TTFs, the daily-report EDM HTML, and gradient reference screenshots (copied to `assets/reference/`).
 
 ## Surfaces
-- **SaaS App (operator console)** — Dashboard · Members · Earning (campaigns). Sunset only on sidebar + primary CTA.
+- **SaaS App (operator console)** — Dashboard · Members · Earning (campaigns). Sunset only on sidebar + primary CTA; the Report look on reports, and sparingly on dashboards (see Gradient rules).
 - **Marketing** — ads, posters, hero shots, tier cards; smooth organic Blob shapes on the 2026 marketing gradient fields (Blush, Meadow, Corner) and the 50 / 35 / 15 colour sets.
 - **EDM & documents** — daily report email plus quotations, proposals and documentation; cream surfaces, 135°/90° pill gradients, text wordmark.
 
@@ -67,9 +67,14 @@ uploads/              original v2.0 source zip contents + daily-report EDM HTML
 ## Gradient rules (from GRADIENT_GUIDELINES.md — authoritative)
 - **Product gradient**: **Sunset**, 50° fixed, sidebar + primary CTA only. **Mist** and **Meadow** (50°) are **legacy promo** gradients — superseded by the Blush and Meadow fields in Marketing Gradients. Citrus, Blossom and pink pastel washes are **retired**.
 - Neutral washes: Cream Wash `180deg #FFFFFF→#FFF5F0`; Orange Corner radial glow bottom-left on white.
-- EDM & document exception: 135° / 90° gradients on small pill elements only (stat pills, split bars). Applies to emails, quotations, proposals and documentation.
-- One gradient surface per product screen; only white display text on Sunset.
-- **Marketing field & blob gradients** (from the 2026 poster references in `assets/reference/` — field-compositions, frame-break-posters, knockout-poster-a/b): `--gradient-meadow-field`, `--gradient-corner-field` (teal + orange corner glow), `--gradient-sunset-flat` (90° blob fill), `--gradient-grape` (green→violet), `--gradient-blush` (pink→teal). Marketing only.
+- EDM & document exception: 135° / 90° gradients on small pill elements only (stat pills, split bars). Applies to emails, quotations, proposals, documentation and the Report look in apps.
+- One gradient surface per product screen, apart from the Report look below; only white display text on Sunset.
+- **Report look in apps** (from `templates/report/`; approved 30 Dec 2026): Blush cover, glow frame, pill and split-bar gradients, daily snapshot and yellow callout may be used in product UI, in these places only:
+  - **Reports and reviews** — the full set, opened by the Blush cover.
+  - **Dashboards** — at most one glow frame, around the main chart, and one callout.
+  - **Never** on lists, tables, forms, settings, dialogs or error messages.
+  - In apps, cream surfaces become white and grey, text on these gradients is `#474242`, a split bar keeps the same two colours on every row, and the colours never stand for status. Always print the number.
+- **Marketing field & blob gradients** (from the 2026 poster references in `assets/reference/` — field-compositions, frame-break-posters, knockout-poster-a/b): `--gradient-meadow-field`, `--gradient-corner-field` (teal + orange corner glow), `--gradient-sunset-flat` (90° blob fill), `--gradient-grape` (green→violet), `--gradient-blush` (pink→teal). Marketing only, except Blush on report covers in apps.
 
 ## Art direction (2026 marketing & documents)
 
@@ -142,7 +147,7 @@ One dominant colour at 50%, one support at 35–0%, one accent at 15–0%. Appro
 - **Page canvas** is the cool gray `#FAFAFA`. Never white. The gray is structural — it's the corridor between cards.
 - **Cards** are pure white `#FFFFFF` with `16px` radius and `shadow-sm` (`0 2px 8px rgba(0,0,0,0.06)`). Every data cluster sits on a card.
 - **Text** is `#5E555A` — a warm muted plum-gray that intentionally steps back from `#000`. Pure black is **never** used for text or fills; the black wordmark colourway is the one exception, on light marketing fields.
-- **The Sunset gradient** (`linear-gradient(50deg, #FF761A 0%, #FF7D36 13%, #FFABE7 100%)`) is the brand essence. Sidebar + primary CTA only — never on content cards, chart fills, or body text. The companion gradients (Mist, Meadow) are reserved for marketing. Citrus and Blossom are retired.
+- **The Sunset gradient** (`linear-gradient(50deg, #FF761A 0%, #FF7D36 13%, #FFABE7 100%)`) is the brand essence. Sidebar + primary CTA only — never on content cards, chart fills, or body text. (The Report look has its own gradients: see Gradient rules.) The companion gradients (Mist, Meadow) are reserved for marketing. Citrus and Blossom are retired.
 - **Product UI gradients render at exactly `50°`** (Sunset on sidebar + CTA). Marketing fields and shape fills use the angles defined in Marketing Gradients (25–40°) — copy them, never improvise.
 
 ### 4.2 Type
